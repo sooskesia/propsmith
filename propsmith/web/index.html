@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Propsmith</title><link rel="icon" href="data:,"><link rel="stylesheet" href="/style.css"></head><body><main>
+<form id="keyform" hidden><p>Paste your <span id="service">DeepSeek</span> API key to start. You can make one at <a href="https://platform.deepseek.com" target="_blank" rel="noreferrer">platform.deepseek.com</a>. It is saved on this computer only.</p>
+<div class="row"><label class="wide">API key<input id="key" type="password" autocomplete="off" spellcheck="false"></label><button>Save key</button></div><p class="note" id="keymsg"></p></form>
+<form id="ask"><textarea id="desc" aria-label="What to make" placeholder="What should it make? Say the parts, colours and materials. Example: 200 litre steel oil barrel, dark blue paint, two raised ribs, sunken lid with two round caps."></textarea>
+<div id="pics"></div>
+<div class="row"><button class="plain" id="pick" type="button">Add photos or a blueprint</button><input type="file" id="file" accept="image/*" multiple hidden><span class="note">or paste or drop them here, up to 4</span></div>
+<div class="row"><label>Length X (m)<input class="num" id="sx" inputmode="decimal"></label><label>Depth Y (m)<input class="num" id="sy" inputmode="decimal"></label><label>Height Z (m)<input class="num" id="sz" inputmode="decimal"></label>
+<label>Quality<select id="quality"><option value="low">Low, quick draft<option value="medium" selected>Medium<option value="high">High</select></label><button id="go">Make it</button></div><p class="note" id="msg"></p></form>
+<h1 id="name">Your first prop</h1><p id="now" role="status">Loading</p><p id="error" role="alert"></p>
+<div id="view"><div id="empty">The model appears here after the first part is built</div></div>
+<div id="bar"><span>Drag to turn, scroll to zoom</span><label><input type="checkbox" id="wire"> Show triangles</label><a id="save" hidden>Download .glb</a><button class="plain" id="stop" type="button" hidden>Stop this job</button></div>
+<form id="paint" hidden><div class="row"><label>Condition<select id="cond"><option value="new">New<option value="used">Used<option value="worn" selected>Worn<option value="wreck">Rusted wreck</select></label>
+<label>Texture<select id="tex"><option value="1024">1024, small props<option value="2048" selected>2048, normal<option value="4096">4096, hero models</select></label>
+<label class="wide">Special wishes (optional)<input id="wish" placeholder="More rust near the bottom, faded red paint"></label><button id="dopaint">Paint it</button></div><p class="note" id="pmsg">Painting adds wear, rust and dirt, then saves the finished prop in your library.</p></form>
+<div id="livebox" hidden><h2>What it is writing</h2><pre id="live"></pre></div>
+<section id="lib" hidden><h2>Your library</h2><div class="row"><button class="plain" id="open" type="button">Open the folder</button><span class="note" id="where"></span></div><div id="shelf"></div></section>
+<div id="list"></div><p class="note"><button class="plain" id="newkey" type="button">Change API key</button></p></main>
+<script src="/viewer.js"></script><script src="/app.js"></script></body></html>

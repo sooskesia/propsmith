@@ -1,0 +1,5 @@
+{
+  "private": true,
+  "scripts": { "build": "esbuild viewer.js --bundle --minify --format=iife --outfile=../propsmith/web/viewer.js" },
+  "devDependencies": { "esbuild": "0.28.2", "three": "0.188.0" }
+}

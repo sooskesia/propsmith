@@ -1,0 +1,6 @@
+data/
+my-assets/
+__pycache__/
+node_modules/
+dev/package-lock.json
+.venv/
